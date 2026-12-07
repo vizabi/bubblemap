@@ -121,7 +121,7 @@ BubbleMap.DEFAULT_UI = {
     "dialogs": {
       "popup": ["colors", "markercontrols", "moreoptions"],
       "sidebar": ["colors", "markercontrols", "size"],
-      "moreoptions": ["opacity", "speed", "size", "colors", "label", "technical", "repeat", "presentation", "about"]
+      "moreoptions": ["opacity", "speed", "size", "colors", "label", "technical", "repeat", "presentation", "dataexport", "about"]
     },
     "markercontrols": {
       "disableSlice": true,
