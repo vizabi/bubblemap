@@ -54,5 +54,9 @@
     "cross-env": "^7.0.3",
     "css.escape": "^1.5.1",
     "vizabi-tool-bundler": "^1.4.0"
+  },
+  "allowScripts": {
+    "fsevents@2.3.3": true,
+    "@parcel/watcher@2.5.1": true
   }
 }
